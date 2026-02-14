@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Adhan App</title>
+    <style>
+      body { font-family: system-ui, Arial; padding: 16px; max-width: 720px; margin: 0 auto; }
+      .row { display: flex; gap: 8px; flex-wrap: wrap; }
+      input, select, button { padding: 10px; font-size: 14px; }
+      pre { background: #f5f5f5; padding: 12px; overflow:auto; }
+      .ok { color: #0a7; }
+      .warn { color: #b60; }
+    </style>
+  </head>
+  <body>
+    <h2>Adhan App (Simple JS + Node)</h2>
+
+    <div class="row">
+      <input id="lat" placeholder="Latitude" />
+      <input id="lng" placeholder="Longitude" />
+      <select id="method">
+        <option value="11">Method 11</option>
+        <option value="2">Method 2</option>
+        <option value="3">Method 3</option>
+        <option value="4">Method 4</option>
+      </select>
+      <button id="useGeo">Use My Location</button>
+      <button id="fetchWeek">Fetch Week</button>
+    </div>
+
+   <p>
+  <button id="enableAudio">Enable Adhan (required once)</button>
+  <span id="audioStatus" class="warn">Audio locked until you click Enable.</span>
+</p>
+
+  <div class="row">
+    <button id="btnPlay">Play</button>
+    <button id="btnPause">Pause</button>
+    <button id="btnStop">Stop</button>
+    <span id="playerStatus"></span>
+  </div>
+
+    <p id="nextInfo"></p>
+    <pre id="out"></pre>
+
+    <script src="app.js"></script>
+  </body>
+</html>
